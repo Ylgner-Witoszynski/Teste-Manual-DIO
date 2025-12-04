@@ -176,7 +176,5 @@ And o envio deve ser bloqueado
 **Ylgner Witoszynski**
 Documentação desenvolvida para prática de **QA**, **testes de software**, **criação de user stories**, **modelo BDD**, **casos de teste** e **boas práticas de documentação técnica**.
 
----
-
 ✅ Reorganizar por pastas
 ✅ Criar README principal para o repositório inteiro
