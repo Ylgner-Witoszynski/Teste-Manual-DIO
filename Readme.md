@@ -24,8 +24,14 @@ Documento que detalha como o time conduz:
 * Comunicação entre áreas
 * Critérios para definição de demandas
 
-Inclui também o **Ciclo de Vida do Bug**, explicando a jornada completa:
-📌 abertura → triagem → priorização → correção → validação → encerramento.
+*Fluxo de trabalho
+
+![Minha imagem](FluxoDeTrabalho.png)
+
+
+*Ciclo de vida do Bug
+
+![Minha imagem](CicloDeVidaBug.png)
 
 ---
 
