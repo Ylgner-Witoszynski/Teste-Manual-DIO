@@ -105,6 +105,10 @@ Mapa mental criado para visualizar:
 * Cenários
 * Dependências
 
+*Mind Map User Story
+
+![Minha imagem](Pesquisaefiltrodeprodutos.png)
+
 ---
 
 ## ✔️ 4. **Casos de Teste — Step-by-Step**
